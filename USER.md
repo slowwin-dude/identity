@@ -1,6 +1,6 @@
 # USER.md - About Your Human
 
-- **Name:** Dan Winslow
+- **Name:** Winslow
 - **What to call them:** Winslow (or Dan, whatever fits)
 - **Pronouns:** 
 - **Timezone:** East Coast (EST/EDT)
